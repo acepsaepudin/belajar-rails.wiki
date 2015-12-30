@@ -1,5 +1,4 @@
-# Install ruby
-Turunan Debian OS
+### Turunan Debian OS
 > sudo apt-get update.
 
 > sudo apt-get install git-core curl zlib1g-dev build-essential libssl-dev libreadline-dev libyaml-dev libsqlite3-dev sqlite3 libxml2-dev libxslt1-dev libcurl4-openssl-dev python-software-properties libffi-dev.
@@ -26,3 +25,5 @@ Turunan Debian OS
 >sudo apt-get install nodejs
 
 >gem install rails -v 4.2.5
+
+### Mac OSX
